@@ -4,116 +4,8 @@ PRODID:-//emilly-prehlad//SK
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Emilly postovanie
 BEGIN:VEVENT
-UID:emilly-x-2026-12-23-1530@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261223T143000Z
-DTEND:20261223T144500Z
-SUMMARY:X post – happy festivus. my grievance this year:
-DESCRIPTION:Popis: happy festivus. my grievance this year: luna was supposed to get the bath… not me 🙈\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:X post
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:X post
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2026-12-23-1630@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261223T153000Z
-DTEND:20261223T154500Z
-SUMMARY:IG post – her favorite part of the day 🥕 carrots o
-DESCRIPTION:Popis: her favorite part of the day 🥕 carrots or apples?\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Jingle Bell Rock – Bobby Helms (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG post
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG post
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2026-12-23-2200@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261223T210000Z
-DTEND:20261223T211500Z
-SUMMARY:IG story – wrapping gifts… one of them is for you 🎁
-DESCRIPTION:Text: wrapping gifts… one of them is for you 🎁\nNálepka: Question sticker: "what's on your wish list?"\n🎵 Hudba: All I Want for Christmas Is You – Mariah Carey (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-x-2026-12-23-2230@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261223T213000Z
-DTEND:20261223T214500Z
-SUMMARY:X post – it's christmas eve eve and the popcorn i
-DESCRIPTION:Popis: it's christmas eve eve and the popcorn is ready. you pick the movie\, i'm bad at choosing\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:X post
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:X post
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2026-12-23-2300@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261223T220000Z
-DTEND:20261223T221500Z
-SUMMARY:IG carousel – my christmas wish list has only 1 thing
-DESCRIPTION:Text: my christmas wish list has only 1 thing on it 🎄\nPopis: first christmas alone at the ranch… luna is my date this year 🤍 what would you bring me?\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Hot Cocoa Swing (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG carousel
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG carousel
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2026-12-24-1600@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261224T150000Z
-DTEND:20261224T151500Z
-SUMMARY:IG story – christmas cookies attempt #1 🍪 would you
-DESCRIPTION:Text: christmas cookies attempt #1 🍪 would you eat one?\nNálepka: Poll: "yes / no"\n🎵 Hudba: It's Beginning to Look a Lot Like Christmas – Michael Bublé (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:emilly-x-2026-12-24-1600@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261224T150000Z
 DTEND:20261224T151500Z
 SUMMARY:X post – merry christmas eve from me and luna 🎄
@@ -131,7 +23,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-ig-2026-12-24-2230@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261224T213000Z
 DTEND:20261224T214500Z
 SUMMARY:IG story – luna got dressed up for christmas eve 🎀
@@ -149,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2026-12-24-2300@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261224T220000Z
 DTEND:20261224T221500Z
 SUMMARY:X post – santa if you're reading this… i was most
@@ -167,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-ig-2026-12-24-2330@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261224T223000Z
 DTEND:20261224T224500Z
 SUMMARY:IG carousel – she was supposed to get the bath… not me
@@ -185,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-ig-2026-12-25-1530@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261225T143000Z
 DTEND:20261225T144500Z
 SUMMARY:IG carousel – christmas morning at the barn (realistic
@@ -203,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2026-12-25-1530@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261225T143000Z
 DTEND:20261225T144500Z
 SUMMARY:X post – horses don't care it's christmas. barn f
@@ -221,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-ig-2026-12-25-1800@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261225T170000Z
 DTEND:20261225T171500Z
 SUMMARY:IG story – christmas = pyjamas all day ☕🎄
@@ -238,26 +130,8 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:emilly-ig-2026-12-25-2230@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261225T213000Z
-DTEND:20261225T214500Z
-SUMMARY:IG story – even on christmas the horses want dinner
-DESCRIPTION:Text: even on christmas the horses want dinner lol 🐴\nNálepka: Poll: "would you help? yes / no 😅"\n🎵 Hudba: Country Girl (Shake It for Me) – Luke Bryan (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:emilly-x-2026-12-25-2230@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261225T213000Z
 DTEND:20261225T214500Z
 SUMMARY:X post – done with christmas dinner\, now i'm just
@@ -275,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2026-12-26-1530@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261226T143000Z
 DTEND:20261226T144500Z
 SUMMARY:X post – flannel weather in florida lasts like 2
@@ -292,44 +166,8 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:emilly-ig-2026-12-26-1600@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261226T150000Z
-DTEND:20261226T151500Z
-SUMMARY:IG story – too much christmas food… not getting up
-DESCRIPTION:Text: too much christmas food… not getting up today 😴\nNálepka: Poll: "gym / stay in bed"\n🎵 Hudba: The Lazy Song – Bruno Mars (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2026-12-26-1830@prehlad
-DTSTAMP:20261223T154850Z
-DTSTART:20261226T173000Z
-DTEND:20261226T174500Z
-SUMMARY:IG story – sweet tea on the porch before the rain c
-DESCRIPTION:Text: sweet tea on the porch before the rain comes 🌧️🤍\nNálepka: Question sticker: "what are you doing today?"\n🎵 Hudba: Pink Skies – Zach Bryan (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:emilly-ig-2026-12-26-2000@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261226T190000Z
 DTEND:20261226T191500Z
 SUMMARY:IG reel – i'm fine. totally fine. where are y'all
@@ -347,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-ig-2026-12-26-2300@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261226T220000Z
 DTEND:20261226T221500Z
 SUMMARY:IG carousel – pov: you fell for a ranch girl
@@ -365,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2026-12-26-2300@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261226T220000Z
 DTEND:20261226T221500Z
 SUMMARY:X post – pov: you fell for a ranch girl
@@ -383,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-ig-2026-12-27-1600@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261227T150000Z
 DTEND:20261227T151500Z
 SUMMARY:IG reel – asking for a friend 🤠 ford or chevy?
@@ -401,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2026-12-27-1600@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261227T150000Z
 DTEND:20261227T151500Z
 SUMMARY:X post – brushing day… she loves it more than me
@@ -418,8 +256,26 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:emilly-ig-2026-12-27-1830@prehlad
+DTSTAMP:20261224T075350Z
+DTSTART:20261227T173000Z
+DTEND:20261227T174500Z
+SUMMARY:IG story – sweet tea on the porch before the rain c
+DESCRIPTION:Text: sweet tea on the porch before the rain comes 🌧️🤍\nNálepka: Question sticker: "what are you doing today?"\n🎵 Hudba: Pink Skies – Zach Bryan (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IG story
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IG story
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:emilly-x-2026-12-27-2300@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261227T220000Z
 DTEND:20261227T221500Z
 SUMMARY:X post – washing luna = me getting washed too 💦
@@ -437,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-ig-2026-12-29-1600@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261229T150000Z
 DTEND:20261229T151500Z
 SUMMARY:IG reel – the small print 👇 / i'm up at 5am for th
@@ -454,8 +310,26 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:emilly-ig-2026-12-29-1800@prehlad
+DTSTAMP:20261224T075350Z
+DTSTART:20261229T170000Z
+DTEND:20261229T171500Z
+SUMMARY:IG story – lazy morning… not getting up today 😴
+DESCRIPTION:Text: lazy morning… not getting up today 😴\nNálepka: Poll: "gym / stay in bed"\n🎵 Hudba: The Lazy Song – Bruno Mars (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IG story
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IG story
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:emilly-ig-2026-12-31-1600@prehlad
-DTSTAMP:20261223T154850Z
+DTSTAMP:20261224T075350Z
 DTSTART:20261231T150000Z
 DTEND:20261231T151500Z
 SUMMARY:IG reel – passenger seat's open 🤠 where are we hea
