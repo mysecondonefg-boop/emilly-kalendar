@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Emilly postovanie
 BEGIN:VEVENT
 UID:emilly-x-2026-12-30-1540@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20261230T144000Z
 DTEND:20261230T145500Z
 SUMMARY:X post – happy hump day 😉 last wednesday of 2026
@@ -22,44 +22,8 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:emilly-ig-2026-12-30-1600@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20261230T150000Z
-DTEND:20261230T151500Z
-SUMMARY:IG reel – you thought you were being smooth… i saw
-DESCRIPTION:Popis: you thought you were being smooth… i saw everything 👀 which one would i catch you on? 👇\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Tennessee Whiskey – Chris Stapleton (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2026-12-30-2230@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20261230T213000Z
-DTEND:20261230T214500Z
-SUMMARY:IG reel – be honest… would you still text her back
-DESCRIPTION:Popis: be honest… would you still text her back? 🐴👇\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Something in the Orange – Zach Bryan (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:emilly-x-2026-12-30-2245@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20261230T214500Z
 DTEND:20261230T220000Z
 SUMMARY:X post – fiesta bowl tonight 🏈 miami vs utah\, and
@@ -77,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2026-12-31-1520@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20261231T142000Z
 DTEND:20261231T143500Z
 SUMMARY:X post – luna gets carrots for being good all yea
@@ -94,44 +58,8 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:emilly-ig-2026-12-31-1600@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20261231T150000Z
-DTEND:20261231T151500Z
-SUMMARY:IG reel – you walked past twice… i noticed 🙈☕ next
-DESCRIPTION:Popis: you walked past twice… i noticed 🙈☕ next time say hi or i'm stealing your coffee too\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Espresso – Sabrina Carpenter (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2026-12-31-1800@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20261231T170000Z
-DTEND:20261231T171500Z
-SUMMARY:IG story – still need someone to kiss at midnight…
-DESCRIPTION:Text: still need someone to kiss at midnight… 😏✨\nNálepka: Poll: "i'm applying 🙋‍♂️ / too shy 🙈"\n🎵 Hudba: Auld Lang Syne – Mariah Carey (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:emilly-x-2026-12-31-2245@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20261231T214500Z
 DTEND:20261231T220000Z
 SUMMARY:X post – nye plan: this chair. still missing a mi
@@ -149,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2027-01-01-1540@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20270101T144000Z
 DTEND:20270101T145500Z
 SUMMARY:X post – first coffee of 2027 ☕ be honest\, would
@@ -166,44 +94,8 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:emilly-ig-2027-01-01-1600@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20270101T150000Z
-DTEND:20270101T151500Z
-SUMMARY:IG reel – 2027 wishlist: one man\, one old truck\, z
-DESCRIPTION:Popis: 2027 wishlist: one man\, one old truck\, zero excuses 🎄 does yours qualify? 👇\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Wagon Wheel – Darius Rucker (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2027-01-01-2100@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20270101T200000Z
-DTEND:20270101T201500Z
-SUMMARY:IG post – new year's day rules: you pick the team\,
-DESCRIPTION:Popis: new year's day rules: you pick the team\, loser buys the wings 🏈 who you got?\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: All My Rowdy Friends – Hank Williams Jr. (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG post
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG post
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:emilly-x-2027-01-01-2240@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20270101T214000Z
 DTEND:20270101T215500Z
 SUMMARY:X post – 2027 resolution: find a cowboy luna actu
@@ -221,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emilly-x-2027-01-02-1550@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20270102T145000Z
 DTEND:20270102T150500Z
 SUMMARY:X post – saturday plan: long walk on the beach. i
@@ -238,44 +130,8 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:emilly-ig-2027-01-02-1600@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20270102T150000Z
-DTEND:20270102T151500Z
-SUMMARY:IG reel – hat on = trouble. hat off = more trouble
-DESCRIPTION:Popis: hat on = trouble. hat off = more trouble 🤠 pick your poison 👇\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Pretty Little Poison – Warren Zeiders (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG reel
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2027-01-02-1800@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20270102T170000Z
-DTEND:20270102T171500Z
-SUMMARY:IG story – barn day… need someone strong to carry t
-DESCRIPTION:Text: barn day… need someone strong to carry the hay 🐴💪\nNálepka: Poll: "i'm coming / too far 😩"\n🎵 Hudba: Wagon Wheel – Darius Rucker (Add music / sticker Music)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG story
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:emilly-x-2027-01-02-2220@prehlad
-DTSTAMP:20261230T141340Z
+DTSTAMP:20261230T142836Z
 DTSTART:20270102T212000Z
 DTEND:20270102T213500Z
 SUMMARY:X post – all dressed up and nobody's buying me fr
@@ -288,42 +144,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:X post
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2027-01-03-2230@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20270103T213000Z
-DTEND:20270103T214500Z
-SUMMARY:IG carousel – florida girl\, night off 🤠
-DESCRIPTION:Text: florida girl\, night off 🤠\nPopis: one dance and you're stuck with me all night 🤠 what song are you requesting?\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Friends in Low Places – Garth Brooks (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG carousel
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG carousel
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:emilly-ig-2027-01-04-1600@prehlad
-DTSTAMP:20261230T141340Z
-DTSTART:20270104T150000Z
-DTEND:20270104T151500Z
-SUMMARY:IG post – it's 82° in january… who's bringing me i
-DESCRIPTION:Popis: it's 82° in january… who's bringing me ice? 😮‍💨🧊\nAdvanced settings → Add AI label\nPotom repost do story („new post 🤍“)\n🎵 Hudba: Here Comes the Sun – The Beatles (Add music\, 10–15 s z refrénu)\nFotky a texty sú v appke Čo kde postnúť.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG post
-TRIGGER:-PT10M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IG post
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
